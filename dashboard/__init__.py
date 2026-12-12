@@ -1,1 +1,1 @@
-"""Attack surface graph and bayesian reachability visualization modules."""
+"""Streamlit UI for the prioritized report."""

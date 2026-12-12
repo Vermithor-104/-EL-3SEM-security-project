@@ -1022,13 +1022,6 @@ main {
     gap: 18px;
 }
 
-.grid-attack-verify {
-    display: grid;
-    grid-template-columns: 280px 1fr;
-    gap: 18px;
-    margin-bottom: 24px;
-}
-
 .chart-canvas-container {
     height: 290px;
     position: relative;
@@ -1672,8 +1665,7 @@ main {
     .stats-ribbon {
         grid-template-columns: repeat(3, 1fr);
     }
-    .grid-dual-command,
-    .grid-attack-verify {
+    .grid-dual-command {
         grid-template-columns: 1fr;
     }
     .compliance-grid {
